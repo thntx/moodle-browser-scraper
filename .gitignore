@@ -1,0 +1,11 @@
+# Ignore everything by default: downloaded course materials land in this folder
+# when you run the script, plus the personal session and the run logs. This keeps
+# you from ever committing them by accident.
+/*
+
+# ...but keep the project files:
+!/.gitignore
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/scraper.py
